@@ -1,14 +1,56 @@
+<div align="center">
+
+<img src="public/logo.svg" width="72" height="72" alt="logo do cd/ui">
+
 # cd/ui
+
+**Componentes React enxutos em Base UI e Tailwind CSS v4. Copia pro seu projeto e eles são seus.**
 
 [English](README.md) · **Português (Brasil)**
 
-![Home do cd/ui: componentes React enxutos em Base UI e Tailwind CSS v4](.github/assets/cd-ui-dark.png)
+35 componentes · 15 blocos · ~1.0 kB gzip por componente · claro e escuro
 
-[cd-ui.vercel.app](https://cd-ui.vercel.app)
+[**Docs**](https://cd-ui.vercel.app/pt/docs) · [**Componentes**](https://cd-ui.vercel.app/pt/docs/components/button) · [**Blocos**](https://cd-ui.vercel.app/pt/blocks) · [**Changelog**](CHANGELOG.md)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/cd-ui-home-light.png">
+  <img src=".github/assets/cd-ui-home-dark.png" width="100%" alt="Home do cd/ui">
+</picture>
+
+</div>
 
 Componentes React acessíveis em [Base UI](https://base-ui.com) e Tailwind CSS v4, distribuídos como **registry do shadcn**: o código vem pro seu projeto e passa a ser seu. Pensados pra pesar o mínimo (medido em bytes a cada build) e serem óbvios de usar, com validação de formulário por Zod.
 
 Feito por Cauã Diório, com a mesma identidade do portfólio: creme/grafite, um amarelo de destaque, prompt de terminal e o mascote em cartoon.
+
+## Visão geral
+
+### 1. Componentes
+
+Cada componente tem uma página com preview ao vivo, o código, o tamanho em gzip e notas de teclado e acessibilidade.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/cd-ui-components-light.png">
+  <img src=".github/assets/cd-ui-components-dark.png" width="100%" alt="Página do Button com preview, tamanho em gzip e comando de instalação">
+</picture>
+
+### 2. Blocos
+
+Telas inteiras feitas com cd/ui: login, hero, preços, configurações e mais. Os formulários vêm validados e todo bloco funciona no claro e no escuro.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/cd-ui-blocks-light.png">
+  <img src=".github/assets/cd-ui-blocks-dark.png" width="100%" alt="Página de blocos com telas de login e cadastro">
+</picture>
+
+### 3. Medido a cada build
+
+Cada componente é medido com esbuild e gzip no build, e os números ficam nas docs. 8 dos 35 são Server Components e não mandam JavaScript pro navegador.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/cd-ui-performance-light.png">
+  <img src=".github/assets/cd-ui-performance-dark.png" width="100%" alt="Página de performance com o tamanho em gzip de cada componente">
+</picture>
 
 ## Usar
 
@@ -45,7 +87,7 @@ npx shadcn@latest add @cd/button
 
 35 componentes (ações, exibição, feedback, formulários, overlays e navegação) e 15 blocos prontos (hero, preços, rodapé e outros). Veja todos nas docs.
 
-- **Leve**: média ~540 B gzip por componente (veja `/docs/performance`). Os que não têm estado são Server Components e não mandam JS.
+- **Leve**: média ~1.0 kB gzip por componente (veja `/docs/performance`). Os que não têm estado são Server Components e não mandam JS.
 - **Zod sem peso**: o `Form` usa só `zod/v4/core`, então aceita `zod` e `zod/mini`. Passe `schema`, dê `name` aos `Field` e o `onSubmit` recebe os dados validados e tipados.
 - **Acessível**: foco, teclado e aria vêm do Base UI. Cada página de componente lista teclas e notas de acessibilidade.
 - **Cartoon**: a variante `cartoon` de Button, Badge e Card (contorno grosso, sombra dura, afunda ao apertar e volta com mola). Ajuste com `--cartoon-ink`, `--cartoon-border`, `--cartoon-offset` e `--press-depth`.
