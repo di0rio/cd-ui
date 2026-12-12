@@ -10,7 +10,7 @@
 
 35 components · 15 blocks · ~1.0 kB gzip per component · light and dark
 
-[**Docs**](https://cd-ui.vercel.app/en/docs) · [**Components**](https://cd-ui.vercel.app/en/docs/components/button) · [**Blocks**](https://cd-ui.vercel.app/en/blocks) · [**Changelog**](CHANGELOG.md)
+[**Docs**](https://cd-ui.di0rio.dev/en/docs) · [**Components**](https://cd-ui.di0rio.dev/en/docs/components/button) · [**Blocks**](https://cd-ui.di0rio.dev/en/blocks) · [**Changelog**](CHANGELOG.md)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/cd-ui-home-light.png">
@@ -67,20 +67,20 @@ Create a minimal `components.json` at the root of your project (no `shadcn init`
 One command installs the theme, `cn`, and every component:
 
 ```bash
-npx shadcn@latest add https://cd-ui.vercel.app/r/all.json
+npx shadcn@latest add https://cd-ui.di0rio.dev/r/all.json
 ```
 
-Blocks (optional): `npx shadcn@latest add https://cd-ui.vercel.app/r/all-blocks.json`.
+Blocks (optional): `npx shadcn@latest add https://cd-ui.di0rio.dev/r/all-blocks.json`.
 
 Single components, by URL or through the `@cd` namespace (register it in `components.json`):
 
 ```bash
-npx shadcn@latest add https://cd-ui.vercel.app/r/theme.json https://cd-ui.vercel.app/r/button.json
+npx shadcn@latest add https://cd-ui.di0rio.dev/r/theme.json https://cd-ui.di0rio.dev/r/button.json
 npx shadcn@latest add @cd/button
 ```
 
 ```json
-{ "registries": { "@cd": "https://cd-ui.vercel.app/r/{name}.json" } }
+{ "registries": { "@cd": "https://cd-ui.di0rio.dev/r/{name}.json" } }
 ```
 
 ## What's inside
