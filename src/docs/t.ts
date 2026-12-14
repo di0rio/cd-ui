@@ -554,7 +554,7 @@ const content = {
         },
       },
       SelectItem: {
-        description: { en: "Option with a yellow check on the right when chosen.", pt: "Opção com check amarelo à direita quando escolhida." },
+        description: { en: "Option with a check on the right when chosen.", pt: "Opção com check à direita quando escolhida." },
         props: { value: { en: "Option value.", pt: "Valor da opção." } },
       },
     },
@@ -890,8 +890,8 @@ const content = {
       },
       AvatarImage: {
         description: {
-          en: "The picture. It only shows after loading successfully.",
-          pt: "A foto. Só aparece depois de carregar com sucesso.",
+          en: "The picture. It only shows once it loads.",
+          pt: "A foto. Só aparece depois que carrega.",
         },
       },
       AvatarFallback: {

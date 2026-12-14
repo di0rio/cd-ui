@@ -197,7 +197,7 @@ export const translations = {
 						border: "border",
 						destructive: "danger",
 					},
-					yellow: "Yellow works as a signal: it shows up in details like focus, check, an enabled switch, and the primary button, without taking over the whole screen.",
+					accent: "No hue: the accent is the ink itself. It shows up in details like focus, check, an enabled switch, and the primary button, and it inverts with the theme. Only error and success keep a color, because they are status.",
 					radiiTitle: "Radii",
 					radii: "`--radius` (0.75rem) is the base. The scale derives from it: `xs` 4px, `sm` 6px, `md` 9px, `lg` 12px, `xl` 18px, `2xl` 24px. Change `--radius` and every size follows.",
 					radiiControls: "Buttons and fields have their own tokens, `--radius-button` and `--radius-field`, both defaulting to `var(--radius)`. Override one to round only buttons (or only fields) without touching the rest:",
@@ -231,7 +231,7 @@ export const translations = {
 						token: "Token",
 						value: "Default",
 						use: "What it does",
-						ink: "Color of the outline and the shadow. Light in dark mode.",
+						ink: "Color of the outline and the shadow. The text color, so it is light in dark mode.",
 						border: "Thickness of the outline.",
 						offset: "How far the hard shadow sticks out.",
 						depth: "How far a press sinks. Keep it at or below the offset.",
@@ -251,7 +251,7 @@ export const translations = {
 					},
 					cartoonCode: ":root {\n  --cartoon-ink: #1c1c1c;\n  --cartoon-border: 3px;\n  --cartoon-offset: 5px;\n  --press-depth: 4px;\n}\n\n/* or only inside one area */\n.checkout {\n  --cartoon-offset: 8px;\n}",
 					customizeTitle: "Customize",
-					customize: "Want a different palette? Change the values in your globals.css. Here, the yellow accent turns green:",
+					customize: "Want a color? Change the values in your globals.css, in both :root and .dark (the dark theme sets its own accent). Here, the ink accent turns green:",
 				},
 				forms: {
 					description: "Pass a Zod schema to Form and connect each field through the name prop. Validate when leaving a field and get typed data on submit.",
@@ -844,7 +844,7 @@ export const translations = {
 							description: "`SelectGroup` groups options, `SelectGroupLabel` names the group, and `SelectSeparator` draws a line between groups.",
 						},
 						SelectItem: {
-							description: "Option with a yellow check on the right when chosen.",
+							description: "Option with a check on the right when chosen.",
 							props: {
 								value: "Option value.",
 							},
@@ -1139,7 +1139,7 @@ export const translations = {
 							description: "Round container, 40px by default. Change the size with `className` (e.g. `size-12`).",
 						},
 						AvatarImage: {
-							description: "The picture. It only shows after loading successfully.",
+							description: "The picture. It only shows once it loads.",
 						},
 						AvatarFallback: {
 							description: "Shown while the image loads or if it fails (usually initials).",
@@ -1798,7 +1798,7 @@ export const translations = {
 						border: "borda",
 						destructive: "perigo",
 					},
-					yellow: "O amarelo funciona como um sinal: aparece em detalhes como foco, check, switch ligado e botão principal, sem tomar a tela toda.",
+					accent: "Sem matiz: o destaque é a própria tinta. Aparece em detalhes como foco, check, switch ligado e botão principal, e inverte junto com o tema. Só erro e sucesso têm cor, porque são status.",
 					radiiTitle: "Raios",
 					radii: "`--radius` (0.75rem) é a base. A escala deriva dela: `xs` 4px, `sm` 6px, `md` 9px, `lg` 12px, `xl` 18px, `2xl` 24px. Mudou o `--radius`, todos os tamanhos acompanham.",
 					radiiControls: "Botões e campos têm tokens próprios, `--radius-button` e `--radius-field`, os dois com padrão `var(--radius)`. Sobrescreva um para arredondar só os botões (ou só os campos) sem mexer no resto:",
@@ -1832,7 +1832,7 @@ export const translations = {
 						token: "Token",
 						value: "Padrão",
 						use: "O que faz",
-						ink: "Cor do contorno e da sombra. Clara no modo escuro.",
+						ink: "Cor do contorno e da sombra. É a cor do texto, então fica clara no modo escuro.",
 						border: "Espessura do contorno.",
 						offset: "Quanto a sombra dura sai para o lado.",
 						depth: "Quanto o clique afunda. Deixe igual ou menor que o deslocamento.",
@@ -1852,7 +1852,7 @@ export const translations = {
 					},
 					cartoonCode: ":root {\n  --cartoon-ink: #1c1c1c;\n  --cartoon-border: 3px;\n  --cartoon-offset: 5px;\n  --press-depth: 4px;\n}\n\n/* ou só dentro de uma área */\n.checkout {\n  --cartoon-offset: 8px;\n}",
 					customizeTitle: "Personalizar",
-					customize: "Quer outra paleta? Troque os valores no seu globals.css. Aqui, o destaque amarelo vira verde:",
+					customize: "Quer uma cor? Troque os valores no seu globals.css, no :root e no .dark (o tema escuro define o próprio destaque). Aqui, o destaque em tinta vira verde:",
 				},
 				forms: {
 					description: "Passe um schema Zod pro Form e conecte cada campo pela prop name. Valide ao sair do campo e receba dados tipados no envio.",
@@ -2445,7 +2445,7 @@ export const translations = {
 							description: "`SelectGroup` agrupa opções, `SelectGroupLabel` dá nome ao grupo e `SelectSeparator` desenha uma linha entre grupos.",
 						},
 						SelectItem: {
-							description: "Opção com check amarelo à direita quando escolhida.",
+							description: "Opção com check à direita quando escolhida.",
 							props: {
 								value: "Valor da opção.",
 							},
@@ -2740,7 +2740,7 @@ export const translations = {
 							description: "Contêiner redondo, de 40px por padrão. Mude o tamanho com `className` (ex.: `size-12`).",
 						},
 						AvatarImage: {
-							description: "A foto. Só aparece depois de carregar com sucesso.",
+							description: "A foto. Só aparece depois que carrega.",
 						},
 						AvatarFallback: {
 							description: "Aparece enquanto a imagem carrega ou se ela falhar (geralmente as iniciais).",

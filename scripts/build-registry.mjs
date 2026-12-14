@@ -62,7 +62,7 @@ const theme = {
   name: "theme",
   type: "registry:theme",
   title: "cd/ui theme",
-  description: "cd/ui color, radius, and motion tokens (cream/graphite + yellow).",
+  description: "cd/ui color, radius, and motion tokens (paper/graphite, ink as the accent).",
   cssVars: {
     theme: {
       "color-brand": "var(--brand)",

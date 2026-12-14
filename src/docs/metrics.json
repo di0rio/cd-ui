@@ -1,13 +1,13 @@
 {
   "button": {
-    "gzip": 1384,
+    "gzip": 1388,
     "client": true,
     "base": [
       "button"
     ]
   },
   "avatar-button": {
-    "gzip": 1821,
+    "gzip": 1824,
     "client": true,
     "base": []
   },
@@ -19,7 +19,7 @@
     ]
   },
   "badge": {
-    "gzip": 707,
+    "gzip": 709,
     "client": false,
     "base": []
   },
@@ -59,7 +59,7 @@
     "base": []
   },
   "data-table": {
-    "gzip": 6764,
+    "gzip": 6763,
     "client": true,
     "base": []
   },
@@ -105,7 +105,7 @@
     ]
   },
   "confetti": {
-    "gzip": 1278,
+    "gzip": 1269,
     "client": true,
     "base": []
   },
@@ -117,7 +117,7 @@
     ]
   },
   "password-input": {
-    "gzip": 1871,
+    "gzip": 1872,
     "client": true,
     "base": []
   },
@@ -172,7 +172,7 @@
     ]
   },
   "pricing-toggle": {
-    "gzip": 1127,
+    "gzip": 1130,
     "client": true,
     "base": []
   },

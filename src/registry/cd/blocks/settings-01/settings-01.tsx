@@ -23,9 +23,9 @@ const schema = z.object({
   username: z
     .string()
     .min(3, "Use at least 3 characters.")
-    .regex(/^[a-z0-9_-]+$/, "Lowercase letters, numbers, - and _ only."),
+    .regex(/^[a-z0-9_-]+$/, "Use only lowercase letters, numbers, - and _."),
   email: z.email("Enter a valid email address."),
-  bio: z.string().max(160, "Keep it under 160 characters."),
+  bio: z.string().max(160, "Use up to 160 characters."),
   timezone: z.string(),
 });
 

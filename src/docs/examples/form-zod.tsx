@@ -9,10 +9,10 @@ import { Form } from "@/registry/cd/ui/form";
 import { Input } from "@/registry/cd/ui/input";
 
 const schema = z.object({
-  name: z.string().trim().min(2, "enter at least 2 letters."),
-  email: z.email("that email doesn't look valid."),
-  password: z.string().min(8, "the password needs 8 characters or more."),
-  terms: z.literal(true, "accept the terms to continue."),
+  name: z.string().trim().min(2, "Enter at least 2 characters."),
+  email: z.email("Enter a valid email address."),
+  password: z.string().min(8, "Use at least 8 characters."),
+  terms: z.literal(true, "Accept the terms to continue."),
 });
 
 export default function FormZod() {

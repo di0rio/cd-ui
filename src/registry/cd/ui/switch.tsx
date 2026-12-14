@@ -4,7 +4,7 @@ import { Switch as SwitchPrimitive } from "@base-ui/react/switch";
 import type * as React from "react";
 import { cn } from "@/registry/cd/lib/utils";
 
-/** On/off. The thumb slides with ease-in-out and the track turns yellow when on. */
+/** On/off. The thumb slides with ease-in-out and the track fills with ink when on. */
 export function Switch({ className, ...props }: SwitchPrimitive.Root.Props): React.ReactElement {
   return (
     <SwitchPrimitive.Root

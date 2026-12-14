@@ -66,7 +66,7 @@ export function Hero02() {
             </div>
           </Card>
           <div className="absolute right-0 bottom-0 flex w-60 rotate-3 items-center gap-3 rounded-2xl border-[3px] border-foreground dark:border-foreground/25 bg-card p-3 text-card-foreground shadow-[5px_5px_0_var(--foreground)] dark:shadow-[5px_5px_0_var(--input)]">
-            <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand">
+            <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand text-brand-contrast">
               <BellIcon aria-hidden="true" className="size-4" />
             </span>
             <p className="text-sm leading-tight">

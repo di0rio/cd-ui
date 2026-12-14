@@ -24,7 +24,7 @@ export function Hero01() {
         <h1 className="text-balance font-bold font-heading text-[44px] leading-[1.02] tracking-[-0.03em] sm:text-[68px]">
           Run your whole team from{" "}
           <span className="relative whitespace-nowrap">
-            <span aria-hidden="true" className="absolute inset-x-[-0.1em] bottom-[0.06em] -z-10 h-[0.38em] -rotate-1 rounded-sm bg-brand" />
+            <span aria-hidden="true" className="absolute inset-x-[-0.1em] bottom-[0.06em] -z-10 h-[0.38em] -rotate-1 rounded-sm bg-brand/20" />
             one place.
           </span>
         </h1>

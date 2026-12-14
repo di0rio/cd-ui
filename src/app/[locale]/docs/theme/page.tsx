@@ -18,7 +18,7 @@ const motionTokens = [
 ] as const;
 
 const cartoonTokens = [
-  { name: "--cartoon-ink", value: "#1c1c1c · #f5f5f5", use: "ink" },
+  { name: "--cartoon-ink", value: "var(--foreground)", use: "ink" },
   { name: "--cartoon-border", value: "2px", use: "border" },
   { name: "--cartoon-offset", value: "3px", use: "offset" },
   { name: "--press-depth", value: "3px", use: "depth" },
@@ -68,7 +68,7 @@ export default async function Theme() {
           </div>
         ))}
       </div>
-      <P>{page.yellow}</P>
+      <P>{page.accent}</P>
 
       <H2 id="radius">{page.radiiTitle}</H2>
       <P>
@@ -170,7 +170,7 @@ export default async function Theme() {
 
       <H2 id="customize">{page.customizeTitle}</H2>
       <P>{page.customize}</P>
-      <Code code={`:root {\n  --brand: #22c55e;\n  --brand-foreground: #15803d;\n  --brand-contrast: #052e16;\n}`} lang="css" title="globals.css" />
+      <Code code={`:root {\n  --brand: #22c55e;\n  --brand-foreground: #15803d;\n  --brand-contrast: #052e16;\n}\n\n.dark {\n  --brand: #22c55e;\n  --brand-foreground: #4ade80;\n  --brand-contrast: #052e16;\n}`} lang="css" title="globals.css" />
     </DocPage>
   );
 }

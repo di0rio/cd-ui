@@ -20,7 +20,8 @@ export type ConfettiOptions = {
   power?: number;
 };
 
-const COLORS = ["var(--brand)", "#E53935", "#1E88E5", "#43A047", "#FB8C00"];
+// Grays only, like the theme. Mid grays read on both paper and graphite.
+const COLORS = ["var(--foreground)", "var(--muted-foreground)", "#5c5c5c", "#8f8f8f"];
 const SHAPES: ConfettiShape[] = ["square", "circle", "strip"];
 const GRAVITY = 1500; // px/s²
 const STEPS = 12; // samples of the physics curve; WAAPI interpolates between them

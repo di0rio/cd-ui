@@ -37,7 +37,7 @@ function Wordmark(): React.ReactElement {
   );
 }
 
-/** The `cd` glyph: the colors follow the theme (graphite on cream, cream on graphite). */
+/** The `cd` glyph: the colors follow the theme (graphite on paper, paper on graphite). */
 function Mark(): React.ReactElement {
   return (
     <svg aria-label="cd/ui" className="size-full" role="img" viewBox="0 0 256 256">

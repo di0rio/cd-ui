@@ -21,7 +21,7 @@
 
 Lightweight, accessible React components built with [Base UI](https://base-ui.com) and Tailwind CSS v4. Distributed as a **shadcn registry**, so component source is copied into your project and stays yours. Bundle sizes are measured at build time, and forms use Zod for validation.
 
-Made by Cauã Diório, with the same visual identity as the portfolio: warm cream and graphite, a bright yellow accent, terminal prompts, and a cartoon mascot.
+Made by Cauã Diório, with the same visual identity as the portfolio: black and white on paper and graphite, ink as the only accent, terminal prompts, and a cartoon mascot.
 
 ## Overview
 
