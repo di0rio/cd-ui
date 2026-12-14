@@ -23,7 +23,7 @@ export default async function Home() {
           <div>
             <Image
               alt=""
-              className="mb-8 size-20 -rotate-6 rounded-[20px] border-2 border-black bg-[#1c1c1c] shadow-[5px_5px_0_var(--brand)] lg:hidden"
+              className="mb-8 size-20 -rotate-6 rounded-[20px] border-2 border-black bg-card shadow-[5px_5px_0_var(--brand)] lg:hidden"
               height={80}
               src="/mascot.svg"
               width={80}
@@ -59,11 +59,11 @@ export default async function Home() {
             </dl>
           </div>
 
-          {/* Mascot: the same cartoon as the portfolio, stuck on like a sticker. */}
+          {/* Mascot: the same cartoon as the portfolio, stuck on like a sticker. The drawing has no background: card fill follows the theme, the ink shadow inverts with it. */}
           <div className="relative mx-auto hidden w-fit lg:block">
             <Image
               alt=""
-              className="size-64 animate-sticker -rotate-6 rounded-[44px] border-[3px] border-black bg-[#1c1c1c] shadow-[10px_10px_0_var(--brand)]"
+              className="size-64 animate-sticker -rotate-6 rounded-[44px] border-[3px] border-black bg-card shadow-[10px_10px_0_var(--brand)]"
               height={256}
               priority
               src="/mascot.svg"
