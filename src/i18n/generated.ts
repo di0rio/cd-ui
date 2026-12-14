@@ -251,7 +251,7 @@ export const translations = {
 					},
 					cartoonCode: ":root {\n  --cartoon-ink: #1c1c1c;\n  --cartoon-border: 3px;\n  --cartoon-offset: 5px;\n  --press-depth: 4px;\n}\n\n/* or only inside one area */\n.checkout {\n  --cartoon-offset: 8px;\n}",
 					customizeTitle: "Customize",
-					customize: "Want a color? Change the values in your globals.css. Here, the ink accent turns green:",
+					customize: "Want a color? Change the values in your globals.css, in both :root and .dark (the dark theme sets its own accent). Here, the ink accent turns green:",
 				},
 				forms: {
 					description: "Pass a Zod schema to Form and connect each field through the name prop. Validate when leaving a field and get typed data on submit.",
@@ -1852,7 +1852,7 @@ export const translations = {
 					},
 					cartoonCode: ":root {\n  --cartoon-ink: #1c1c1c;\n  --cartoon-border: 3px;\n  --cartoon-offset: 5px;\n  --press-depth: 4px;\n}\n\n/* ou só dentro de uma área */\n.checkout {\n  --cartoon-offset: 8px;\n}",
 					customizeTitle: "Personalizar",
-					customize: "Quer uma cor? Troque os valores no seu globals.css. Aqui, o destaque em tinta vira verde:",
+					customize: "Quer uma cor? Troque os valores no seu globals.css, no :root e no .dark (o tema escuro define o próprio destaque). Aqui, o destaque em tinta vira verde:",
 				},
 				forms: {
 					description: "Passe um schema Zod pro Form e conecte cada campo pela prop name. Valide ao sair do campo e receba dados tipados no envio.",

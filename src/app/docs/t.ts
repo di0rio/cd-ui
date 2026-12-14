@@ -252,8 +252,8 @@ const theme = {
   },
   customizeTitle: { en: "Customize", pt: "Personalizar" },
   customize: {
-    en: "Want a color? Change the values in your globals.css. Here, the ink accent turns green:",
-    pt: "Quer uma cor? Troque os valores no seu globals.css. Aqui, o destaque em tinta vira verde:",
+    en: "Want a color? Change the values in your globals.css, in both :root and .dark (the dark theme sets its own accent). Here, the ink accent turns green:",
+    pt: "Quer uma cor? Troque os valores no seu globals.css, no :root e no .dark (o tema escuro define o próprio destaque). Aqui, o destaque em tinta vira verde:",
   },
 };
 

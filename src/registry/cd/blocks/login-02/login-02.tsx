@@ -85,7 +85,7 @@ export function Login02() {
               “We replaced three internal tools with Acme and nobody asked where they went.”
             </blockquote>
             <figcaption className="mt-4 flex items-center gap-3 text-sm">
-              <span className="grid size-9 place-items-center rounded-full border-2 border-foreground dark:border-foreground/25 bg-brand font-bold">MR</span>
+              <span className="grid size-9 place-items-center rounded-full border-2 border-foreground dark:border-foreground/25 bg-brand font-bold text-brand-contrast">MR</span>
               <span>
                 <span className="block font-semibold">Maya Ramos</span>
                 <span className="block text-muted-foreground">Head of Operations, Northwind</span>

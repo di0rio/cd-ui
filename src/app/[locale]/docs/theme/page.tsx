@@ -170,7 +170,7 @@ export default async function Theme() {
 
       <H2 id="customize">{page.customizeTitle}</H2>
       <P>{page.customize}</P>
-      <Code code={`:root {\n  --brand: #22c55e;\n  --brand-foreground: #15803d;\n  --brand-contrast: #052e16;\n}`} lang="css" title="globals.css" />
+      <Code code={`:root {\n  --brand: #22c55e;\n  --brand-foreground: #15803d;\n  --brand-contrast: #052e16;\n}\n\n.dark {\n  --brand: #22c55e;\n  --brand-foreground: #4ade80;\n  --brand-contrast: #052e16;\n}`} lang="css" title="globals.css" />
     </DocPage>
   );
 }
