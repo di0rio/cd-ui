@@ -554,7 +554,7 @@ const content = {
         },
       },
       SelectItem: {
-        description: { en: "Option with a yellow check on the right when chosen.", pt: "Opção com check amarelo à direita quando escolhida." },
+        description: { en: "Option with a check on the right when chosen.", pt: "Opção com check à direita quando escolhida." },
         props: { value: { en: "Option value.", pt: "Valor da opção." } },
       },
     },

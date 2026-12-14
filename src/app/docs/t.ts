@@ -155,9 +155,9 @@ const theme = {
     border: { en: "border", pt: "borda" },
     destructive: { en: "danger", pt: "perigo" },
   },
-  yellow: {
-    en: "Yellow works as a signal: it shows up in details like focus, check, an enabled switch, and the primary button, without taking over the whole screen.",
-    pt: "O amarelo funciona como um sinal: aparece em detalhes como foco, check, switch ligado e botão principal, sem tomar a tela toda.",
+  accent: {
+    en: "No hue: the accent is the ink itself. It shows up in details like focus, check, an enabled switch, and the primary button, and it inverts with the theme. Only error and success keep a color, because they are status.",
+    pt: "Sem matiz: o destaque é a própria tinta. Aparece em detalhes como foco, check, switch ligado e botão principal, e inverte junto com o tema. Só erro e sucesso têm cor, porque são status.",
   },
   radiiTitle: { en: "Radii", pt: "Raios" },
   radii: {
@@ -228,7 +228,7 @@ const theme = {
     token: { en: "Token", pt: "Token" },
     value: { en: "Default", pt: "Padrão" },
     use: { en: "What it does", pt: "O que faz" },
-    ink: { en: "Color of the outline and the shadow. Light in dark mode.", pt: "Cor do contorno e da sombra. Clara no modo escuro." },
+    ink: { en: "Color of the outline and the shadow. The text color, so it is light in dark mode.", pt: "Cor do contorno e da sombra. É a cor do texto, então fica clara no modo escuro." },
     border: { en: "Thickness of the outline.", pt: "Espessura do contorno." },
     offset: { en: "How far the hard shadow sticks out.", pt: "Quanto a sombra dura sai para o lado." },
     depth: { en: "How far a press sinks. Keep it at or below the offset.", pt: "Quanto o clique afunda. Deixe igual ou menor que o deslocamento." },
@@ -252,8 +252,8 @@ const theme = {
   },
   customizeTitle: { en: "Customize", pt: "Personalizar" },
   customize: {
-    en: "Want a different palette? Change the values in your globals.css. Here, the yellow accent turns green:",
-    pt: "Quer outra paleta? Troque os valores no seu globals.css. Aqui, o destaque amarelo vira verde:",
+    en: "Want a color? Change the values in your globals.css. Here, the ink accent turns green:",
+    pt: "Quer uma cor? Troque os valores no seu globals.css. Aqui, o destaque em tinta vira verde:",
   },
 };
 
