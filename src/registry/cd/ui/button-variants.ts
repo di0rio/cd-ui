@@ -22,7 +22,8 @@ export const buttonVariants = cva(
         // Keycap, like Kbd: the bottom edge is a shadow (layout stays put) that disappears when pressed.
         key: "border-input bg-background font-mono shadow-[0_2px_0_0_var(--input)] hover:bg-accent motion-safe:active:translate-y-[2px] motion-safe:active:scale-100 motion-safe:active:shadow-none",
         // Sticker: thick ink outline, hard shadow it sinks into on press, a little squash and a springy release (tokens in cartoon.ts).
-        cartoon: `${cartoon} ${cartoonPress} bg-brand font-bold text-brand-contrast hover:bg-brand/90`,
+        // Filled with card, not brand: the brand is the ink, so an ink fill would melt into its own outline and shadow.
+        cartoon: `${cartoon} ${cartoonPress} bg-card font-bold text-foreground hover:bg-accent`,
       },
       size: {
         sm: "h-8 px-3 text-sm",

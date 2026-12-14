@@ -13,8 +13,8 @@ export const badgeVariants = cva(
         outline: "border-border text-foreground",
         muted: "border-transparent bg-muted text-muted-foreground",
         destructive: "border-transparent bg-destructive/12 text-destructive-foreground",
-        // Same sticker look as Button and Card, with a smaller offset to fit the size.
-        cartoon: `${cartoon} bg-brand font-bold text-brand-contrast [--cartoon-offset:2px]`,
+        // Same sticker look as Button and Card (card fill, see button-variants.ts), with a smaller offset to fit the size.
+        cartoon: `${cartoon} bg-card font-bold text-foreground [--cartoon-offset:2px]`,
       },
     },
     defaultVariants: { variant: "default" },

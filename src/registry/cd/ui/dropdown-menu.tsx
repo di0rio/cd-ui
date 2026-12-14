@@ -12,7 +12,7 @@ export const DropdownMenuGroup = MenuPrimitive.Group;
 export const DropdownMenuRadioGroup = MenuPrimitive.RadioGroup;
 export const DropdownMenuSub = MenuPrimitive.SubmenuRoot;
 
-// The highlighted row gets a brand tint and a cursor-yellow bar on its left edge, like the line under a terminal cursor.
+// The highlighted row gets a light ink tint and an ink bar on its left edge, like the line under a terminal cursor.
 const itemClass = cn(
   "relative flex min-h-8 cursor-default items-center gap-2.5 rounded-sm px-2.5 text-sm outline-none select-none",
   "before:absolute before:inset-y-1.5 before:left-0 before:w-0.5 before:rounded-full before:bg-brand before:opacity-0 before:transition-opacity before:duration-fast",

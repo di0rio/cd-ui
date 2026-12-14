@@ -2,13 +2,14 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* cd/ui tokens: cream/graphite, one yellow accent, thin borders. */
+/* cd/ui tokens: paper/graphite, no hue. The accent is the ink itself (text color), so it inverts with the theme.
+   Only error and success keep a color: they are status, not decoration. */
 :root {
-  --background: #f6f4ee;
+  --background: #f5f5f5;
   --foreground: #262626;
-  --card: #fbfaf6;
+  --card: #fafafa;
   --card-foreground: #262626;
-  --popover: #fbfaf6;
+  --popover: #fafafa;
   --popover-foreground: #262626;
   --muted: rgb(0 0 0 / 0.04);
   --muted-foreground: #686868;
@@ -16,12 +17,13 @@
   --accent-foreground: #262626;
   --border: rgb(0 0 0 / 0.08);
   --input: rgb(0 0 0 / 0.12);
-  --ring: #e0b320;
+  --ring: var(--foreground);
   --destructive: #dc2626;
   --destructive-foreground: #b91c1c;
-  --brand: #ffd23f;
-  --brand-foreground: #7a5c00;
-  --brand-contrast: #1c1c1c;
+  /* Set again in .dark: a var() resolves where it is declared, so a .dark on a subtree would otherwise inherit the light ink. */
+  --brand: var(--foreground);
+  --brand-foreground: var(--foreground);
+  --brand-contrast: var(--background);
   --success: #16a34a;
   --success-foreground: #15803d;
   --radius: 0.75rem;
@@ -39,7 +41,7 @@
   --cd-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 
   /* Cartoon style (Button, Badge and Card variant="cartoon"): outline, hard shadow and how far a press sinks. */
-  --cartoon-ink: #1c1c1c;
+  --cartoon-ink: var(--foreground);
   --cartoon-border: 2px;
   --cartoon-offset: 3px;
   --press-depth: 3px;
@@ -59,9 +61,9 @@
 .dark {
   --background: #1c1c1c;
   --foreground: #f5f5f5;
-  --card: #222220;
+  --card: #222222;
   --card-foreground: #f5f5f5;
-  --popover: #222220;
+  --popover: #222222;
   --popover-foreground: #f5f5f5;
   --muted: rgb(255 255 255 / 0.04);
   --muted-foreground: #8a8a8a;
@@ -69,12 +71,14 @@
   --accent-foreground: #f5f5f5;
   --border: rgb(255 255 255 / 0.08);
   --input: rgb(255 255 255 / 0.12);
-  --ring: #ffd23f;
+  --ring: var(--foreground);
   --destructive: #dc2626;
   --destructive-foreground: #f87171;
-  --brand-foreground: #ffd23f;
+  --brand: var(--foreground);
+  --brand-foreground: var(--foreground);
+  --brand-contrast: var(--background);
   --success-foreground: #4ade80;
-  --cartoon-ink: #f5f5f5;
+  --cartoon-ink: var(--foreground);
 }
 
 @theme inline {
@@ -155,7 +159,8 @@
     @apply bg-background text-foreground;
   }
   ::selection {
-    background: color-mix(in srgb, var(--brand) 45%, transparent);
+    /* Ink at 16%: at 45% the selected text would disappear into it. */
+    background: color-mix(in srgb, var(--brand) 16%, transparent);
   }
 }
 
