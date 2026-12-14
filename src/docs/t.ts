@@ -890,8 +890,8 @@ const content = {
       },
       AvatarImage: {
         description: {
-          en: "The picture. It only shows after loading successfully.",
-          pt: "A foto. Só aparece depois de carregar com sucesso.",
+          en: "The picture. It only shows once it loads.",
+          pt: "A foto. Só aparece depois que carrega.",
         },
       },
       AvatarFallback: {

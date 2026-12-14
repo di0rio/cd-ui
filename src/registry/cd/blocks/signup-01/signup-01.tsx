@@ -12,15 +12,15 @@ import { PasswordInput } from "@/registry/cd/ui/password-input";
 
 const schema = z
   .object({
-    firstName: z.string().trim().min(1, "Required."),
-    lastName: z.string().trim().min(1, "Required."),
+    firstName: z.string().trim().min(1, "Enter your first name."),
+    lastName: z.string().trim().min(1, "Enter your last name."),
     email: z.email("Enter a valid email address."),
     password: z.string().min(8, "Use at least 8 characters."),
     confirm: z.string().min(1, "Confirm your password."),
     terms: z.literal(true, "Accept the terms to continue."),
   })
   // Cross-field rule: runs on submit and lands on the "confirm" field.
-  .refine((values) => values.password === values.confirm, { message: "Passwords don't match.", path: ["confirm"] });
+  .refine((values) => values.password === values.confirm, { message: "Enter the same password in both fields.", path: ["confirm"] });
 
 /** Account creation card: two-column name, password confirmation, terms checkbox and a loading submit. */
 export function Signup01() {

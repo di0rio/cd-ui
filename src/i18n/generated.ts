@@ -1139,7 +1139,7 @@ export const translations = {
 							description: "Round container, 40px by default. Change the size with `className` (e.g. `size-12`).",
 						},
 						AvatarImage: {
-							description: "The picture. It only shows after loading successfully.",
+							description: "The picture. It only shows once it loads.",
 						},
 						AvatarFallback: {
 							description: "Shown while the image loads or if it fails (usually initials).",
@@ -2740,7 +2740,7 @@ export const translations = {
 							description: "Contêiner redondo, de 40px por padrão. Mude o tamanho com `className` (ex.: `size-12`).",
 						},
 						AvatarImage: {
-							description: "A foto. Só aparece depois de carregar com sucesso.",
+							description: "A foto. Só aparece depois que carrega.",
 						},
 						AvatarFallback: {
 							description: "Aparece enquanto a imagem carrega ou se ela falhar (geralmente as iniciais).",
